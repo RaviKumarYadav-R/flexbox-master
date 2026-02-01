@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLEXBOX | Ravi</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <p>FLEXBOX | <span>Ravi</span></p>
+        <button aria-label="theme-Switcher">Light</button>
+    </header>
+
+    <main>
+        <div class="left">
+            <h1>Flexbox live preview</h1>
+            <div class="flex-container">
+                <div style="width: 50px; height: 50px; background-color: purple;" class="child child-1">1</div>
+                <div style="width: 50px; height: 30px; background-color: blue;" class="child child-2">2</div>
+                <div style="width: 50px; height: 50px; background-color: orange;" class="child child-3">3</div>
+                <div style="width: 50px; height: 40px; background-color: green;" class="child child-4">4</div>
+                <div style="width: 50px; height: 50px; background-color: red;" class="child child-5">5</div>
+            </div>
+        </div>
+        <div class="right">
+            <h2>Flex Properties</h2>
+            <div class="select-container">
+                <div class="group">
+                    <label for="direction">flex-direction</label>
+                    <select name="flexDirection" id="direction">
+                        <Option value="row" selected>row</Option>
+                        <Option value="row-reverse">row-reverse</Option>
+                        <Option value="column">column</Option>
+                        <Option value="column-reverse">column-reverse</Option>
+                    </select>
+                </div>
+
+                <div class="group">
+                    <label for="justify">justify-content</label>
+                    <select name="justifyContent" id="justify">
+                        <Option value="flex-start" selected>flex-start</Option>
+                        <Option value="flex-end">flex-end</Option>
+                        <Option value="center">center</Option>
+                        <Option value="space-between">space-between</Option>
+                        <Option value="space-around">space-around</Option>
+                        <Option value="space-evenly">space-evenly</Option>
+                    </select>
+                </div>
+                <div class="group">
+                    <label for="items">align-items</label>
+                    <select name="alignItems" id="items">
+                        <Option value="stretch" selected>stretch</Option>
+                        <Option value="flex-start">flex-start</Option>
+                        <Option value="flex-end">flex-end</Option>
+                        <Option value="center">center</Option>
+                        <Option value="baseline">baseline</Option>
+                    </select>
+                </div>
+                <div class="group">
+                    <label for="wrap">flex-wrap</label>
+                    <select name="flexWrap" id="wrap">
+                        <Option value="now-wrap" selected>nowrap</Option>
+                        <Option value="wrap">wrap</Option>
+                        <Option value="wrap-reverse">wrap-reversee</Option>
+                    </select>
+                </div>
+                <div class="group">
+                    <label for="gap">flex-direction</label>
+                    <select name="gap" id="gap">
+                        <Option value="none" selected>none</Option>
+                        <Option value="4px">4px</Option>
+                        <Option value="8px">8px</Option>
+                        <Option value="12px">12px</Option>
+                        <Option value="16px">16px</Option>
+                        <Option value="20px">20px</Option>
+                        <Option value="24px">24px</Option>
+                        <Option value="28px">28px</Option>
+                        <Option value="32px">32px</Option>
+
+                    </select>
+                </div>
+
+
+            </div>
+            <h3>Generated CSS</h3>
+            <div class="dummy-css">
+                <pre class="output">
+
+</pre>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

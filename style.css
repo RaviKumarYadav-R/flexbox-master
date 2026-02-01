@@ -1,0 +1,122 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --button-color: #6200e8;
+  --button-text: #fff;
+  --shadow: 0 2px 5px rgba(255, 255, 255, 0.2);
+  --color: #ffffff;
+  --background-color: #242424;
+
+  /* radius */
+  --button-radius: 32px;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background-color);
+  color: var(--color);
+}
+
+header {
+  max-width: 1240px;
+  width: 100%;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 1rem;
+  margin-top: 10px;
+  border-radius: 1rem;
+  box-shadow: var(--shadow);
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+header button {
+  background-color: var(--button-color);
+  color: var(--button-text);
+  border-radius: var(--button-radius);
+  padding: 8px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+main {
+  max-width: 1240px;
+  margin-inline: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 2rem;
+  padding-top: 6rem;
+  min-height: 100vh;
+}
+
+.left {
+  border: 1px solid #242424;
+  flex: 1;
+  padding: 1rem;
+  border-radius: 1rem;
+  background-color: #000000;
+}
+
+.right {
+  border: 1px solid #242424;
+  padding: 1rem;
+  border-radius: 1rem;
+  background-color: #000000;
+  min-width: 300px;
+}
+
+.left .flex-container {
+  margin-top: 1rem;
+  border: 2px dashed #fff;
+  background-color: #222;
+  border-radius: 1rem;
+  display: flex;
+  padding: 1rem;
+  height: 500px;
+  transition: all 2 ease-in;
+}
+
+.child {
+  border-radius: 4px;
+  display: flex;align-items: center;justify-content: center;
+}
+
+.right h2 {
+  margin-bottom: 1rem;
+}
+
+.right .group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.group label {
+  font-weight: 600;
+}
+
+.group select {
+  height: 2rem;
+  border-radius: 1rem;
+  padding: 0 0.5rem;
+  background-color: #111;
+  color: #fff;
+  cursor: pointer;
+}
+
+.right h3 {
+  margin-block: 1rem 0.5rem;
+}
+
+.dummy-css {
+  background-color: #222;
+  padding: 0.5rem;
+}
